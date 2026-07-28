@@ -1,0 +1,11 @@
+<item>
+	<title></title>
+	<description>This is a podcast episode</description>
+  <pubDate>Sun, 21 May 2023 18:00:00 CEST</pubDate>
+  <enclosure 
+    url="https://podcastsite.com/podcastdirectory/podcastname/001.mp3" 
+    type="audio/mpeg" 
+    length="29611629"/>
+  <itunes:duration>20:33</itunes:duration>
+  <guid isPermaLink="false">pod001</guid>
+</item>

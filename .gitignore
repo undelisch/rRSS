@@ -1,0 +1,10 @@
+# RStudio project stuff
+.Rproj.user/
+
+# R session blobs
+.RData
+.Rhistory
+.Ruserdata
+
+# Personal backups
+app_backup_001.R
